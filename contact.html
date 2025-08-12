@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Review & Favorite Author</title>
+<style>
+    body {
+        font-family: "Georgia", serif;
+        background-color: #f9f5f0;
+        margin: 0;
+        padding: 0;
+    }
+    .container {
+        max-width: 600px;
+        margin: 50px auto;
+        background: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+        text-align: center;
+        color: #5b4636;
+    }
+    p {
+        text-align: center;
+        color: #666;
+    }
+    label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+        color: #5b4636;
+    }
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 1em;
+    }
+    textarea {
+        resize: vertical;
+        height: 100px;
+    }
+    button {
+        display: block;
+        margin: 20px auto 0;
+        padding: 12px 25px;
+        background-color: #d4a373;
+        border: none;
+        color: #fff;
+        font-size: 1em;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button:hover {
+        background-color: #b37a50;
+    }
+    .reviews {
+        margin-top: 30px;
+    }
+    .review-card {
+        background: #f4e9dc;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .review-card strong {
+        color: #5b4636;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Share Your Thoughts</h1>
+    <p>We’d love to know what you think about our first website — and who your favorite author is!</p>
+    
+    <form id="reviewForm">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="e.g. Rameen Basit" required>
+
+        <label for="review">Your Review</label>
+        <textarea id="review" name="review" placeholder="Write your review here..." required></textarea>
+        
+        <label for="author">Favorite Author</label>
+        <input type="text" id="author" name="author" placeholder="e.g. Jane Austen" required>
+        
+        <button type="submit">Submit</button>
+    </form>
+
+    <div class="reviews" id="reviewsList">
+        <h2>What Readers Say</h2>
+    </div>
+</div>
+
+<script>
+    const form = document.getElementById("reviewForm");
+    const reviewsList = document.getElementById("reviewsList");
+
+    // Load reviews from localStorage
+    function loadReviews() {
+        const reviews = JSON.parse(localStorage.getItem("bookReviews")) || [];
+        reviewsList.innerHTML = "<h2>What Readers Say</h2>";
+        reviews.forEach(r => {
+            const card = document.createElement("div");
+            card.classList.add("review-card");
+            card.innerHTML = `
+                <p><strong>${r.name}</strong> says:</p>
+                <p>${r.review}</p>
+                <p><em>Favorite Author:</em> ${r.author}</p>
+            `;
+            reviewsList.appendChild(card);
+        });
+    }
+
+    // Handle form submission
+    form.addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const review = document.getElementById("review").value.trim();
+        const author = document.getElementById("author").value.trim();
+
+        if (name && review && author) {
+            const reviews = JSON.parse(localStorage.getItem("bookReviews")) || [];
+            reviews.push({ name, review, author });
+            localStorage.setItem("bookReviews", JSON.stringify(reviews));
+            form.reset();
+            loadReviews();
+        }
+    });
+
+    // Initial load
+    loadReviews();
+</script>
+
+</body>
+</html>

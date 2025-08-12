@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            background-color:burlywood;
+        }
+        header h1{
+            text-align: center;
+            text-decoration: underline;
+            color: maroon;
+            }
+            p {
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-size: 30px;
+                font-weight: 300;
+                color: black;
+            }
+            .quote-container{
+                display: flex;
+                gap: 20px;
+                padding: 20px;
+
+            }
+            .quote-card{
+                flex: 1 1 300px;
+                background-color:rgb(243, 214, 197);
+                border: 2px solid brown;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+                transition: transform 0.3s ease,
+                box-shadow 0.3s ease ;
+                cursor: pointer;
+            }
+
+            .quote-card:hover{
+                transform: translateY(-8px);
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Favorite Quotations</h1>
+        </header>
+        <div class="quote-container">
+            <div class="quote-card">
+          <p>
+          "I want to talk about eveything with atleast one person
+          as I talk about things with myself."
+          <h2> - Fyodor Dostoyevsky</h2>
+          </p>
+            </div>
+          <div class="quote-card">
+            <p>
+          "And what I really intented to say
+           in the end remains unsaid."
+            </p>
+            <h2>- Franz Kafka</h2>
+         </div>
+         <div class="quote-card">
+            <p>
+           "A man's heart is a wretched, wretched thing. It isn't 
+           like a mother's womb. It won't bleed. It won't 
+           stretch to make room for you."
+            </p> 
+            <h2>- Khalid Hosseni</h2>
+        </div>
+        </div>
+
+        <br>
+        <br>
+
+
+        <br>
+
+        <div class="quote-container">
+            <div class="quote-card">
+          <p>
+
+“Knowing how to belong to yourself is an art in a world where everyone is finding their home in others.”
+          <h2> - Renuka Gavrani</h2>
+          </p>
+            </div>
+          <div class="quote-card">
+            <p>
+
+“My mother always says the only way two people can keep a secret,” she says, “is if one of them is dead.”
+            </p>
+            <h2>- Freida McFadden</h2>
+         </div>
+         <div class="quote-card">
+            <p>
+           "It's stop here with me and you. It ends with
+           us."
+            </p> 
+            <h2>- Colleen Hoover</h2>
+         </div>
+
+        </div>
+    
+</body>
+</html>

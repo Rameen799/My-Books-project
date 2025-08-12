@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favourite Books</title>
+
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <header>
+        <h1>Echoes of Words</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="books.html">About</a>
+        <a href="authors.html">Authors</a>
+        <a href="Quotes.html">Quotes</a>
+        <a href="contact.html">Contact</a>
+
+    </nav> 
+<br>
+<br>
+
+<input type="text" id="searchBar" placeholder="Search for a book" />
+<div id="searchResults"></div>
+
+    <br>
+    <div id="popup-message"></div>
+
+    <section class="book-section">
+    <div class="book-container">
+        <div class="book-card">
+        <img src="https://i.pinimg.com/736x/e4/9a/3c/e49a3c3938fd092dc9a98394223f9c6f.jpg"  width="300px" alt="Book 1 Cover">
+        <h3> White Nights</h3>
+        <p>
+            Fyodor Dostoyevsky's exploration of morality,
+            guilt and redemption.
+        </p>
+        <button class="fav-btn" data-book = "White Nights"> ❤️ Add to Favorites</button>
+        </div>
+
+        <div class="book-card">
+        <img src= "https://i.pinimg.com/1200x/07/f6/c7/07f6c77dd59caa6a538fcc15e7f3b35a.jpg" >
+        <h3> Metamorphosis</h3>
+        <p>
+           Franz Kafka's haunting tale of transformation
+           and alienation.
+        </p>
+        <button class="fav-btn"  data-book = "Metamorphosis"> ❤️ Add to Favorites</button>
+        </div>
+        
+        <div class="book-card">
+        <img src=" https://i.pinimg.com/1200x/1e/6f/05/1e6f0500806eb8e991f8eb7c1f005b29.jpg"  width="300px" alt="Book 3 Cover">
+        <h3> A Thousand Splendid Suns</h3>
+        <p>
+            A moving story about love, loss and
+            resilence written by Khalid hosseni.
+        </p>
+        <button class="fav-btn" data-book = "A Thousand Splendid Suns"> ❤️ Add to Favorites</button>
+ </div>
+
+        </div>
+    </section> <hr>
+    <br>
+
+ <section class="book-section">
+    <div id="popup-message"></div>
+    <div class="book-container">
+        <div class="book-card">
+            <img src="https://i.pinimg.com/1200x/97/de/8c/97de8c0c0fec7d0e882d575bda7d1152.jpg"  width="300px" alt="Book 4 Cover">
+            <h3>The Art of being Alone</h3>
+            <p>
+          A thoughtful exploration by Renuka Gavrani on finding
+          comfort in solitude and building a deeper connection with
+          oneself.
+            </p>
+            <button class="fav-btn" data-book = "The Art of being Alone"> ❤️ Add to Favorites</button>
+        </div> 
+        <div class="book-card">
+            <img src="https://i.pinimg.com/736x/6a/a9/df/6aa9df7c16bbea9e91b306d56e87488e.jpg"  width="300px" alt="Book 5 Cover">
+            <h3>Never Lie</h3>
+           <p>
+            A tense psychological thriller by Freida McFadden, where a
+            snowbound mansion hides chilling secrets and dangerous truths.
+           </p>
+           <button class="fav-btn" data-book = "Never Lie"> ❤️ Add to Favorites</button>
+        </div>
+        <div class="book-card">
+            <img src="https://i.pinimg.com/1200x/dd/d1/6b/ddd16b2a048516ac4417257ef4be0ba8.jpg" width="300px" alt="Book 6 Cover">
+            <h3>It Ends With Us</h3>
+            <p>
+           A heartful novel by Colleen Hoover about love, resilence,
+           and breaking the cycle of abuse.
+            </p>
+        <button class="fav-btn" data-book = " It Ends With Us"> ❤️ Add to Favorites</button>
+        </div>
+    </div>
+</section>
+ <script src="script.js"></script>
+</body>
+</html>

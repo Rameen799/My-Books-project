@@ -1,0 +1,119 @@
+body{
+    background-color: rgb(221, 193, 160);
+}
+
+header h1{
+    color: black;
+    text-decoration: underline;
+    font-family: Georgia;
+    text-align: center;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+nav a{
+    margin: 0 10px;
+    text-decoration: underline;
+    color: black;
+    font-family:Georgia;
+    font-size: 20px;
+    background-color: bisque;
+    border-radius: 60px;
+}
+section{
+    margin-bottom: 60px;
+}
+.book-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 20px;
+}
+.book-card{
+    background-color:#fff ;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+.fav-btn{
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    font: 16px;
+    border-radius: 25px;
+    color: maroon;
+    background-color: white;
+    cursor: pointer;
+    border: 2px solid maroon;
+}
+
+#popup-message {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateY(-50%);
+    background: #333;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4 ease;
+    z-index: 9999;
+}
+
+#popup-message.show{
+    opacity: 1;
+}
+
+#searchBar {
+    display: block;
+    width: 50%;
+    margin: 20px auto;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+#searchResults div{
+cursor: pointer;
+margin: 10px 0;
+padding: 8px;
+border:1px solid #ccc ;
+border-radius: 5px;
+}
+
+#searchResults div:hover{
+    background-color: #f0f0f0;
+}
+
+.book-card img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.book-card p{
+    padding: 15px;
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.4;
+}
+.book-card h3{
+    text-align: center;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+

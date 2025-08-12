@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Details</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    img {
+        max-width: 300px;
+        display: block;
+        margin: 20px 0;
+    }
+    h1 {
+        color: #333;
+    }
+</style>
+</head>
+<body>
+
+<h1 id="bookName"></h1> <!-- fixed id -->
+<img id="bookImage" alt="Book Image">
+<p id="bookDescription"></p>
+
+<script>
+const selectedBook = JSON.parse(localStorage.getItem("selectedBook"));
+
+if (selectedBook) {
+    document.getElementById("bookName").textContent = selectedBook.name;
+    document.getElementById("bookImage").src = selectedBook.image;
+    document.getElementById("bookDescription").textContent = selectedBook.description;
+} else {
+    document.body.innerHTML = "<p>No book selected. Please go back and search again.</p>";
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
